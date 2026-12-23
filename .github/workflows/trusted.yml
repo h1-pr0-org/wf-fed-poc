@@ -25,7 +25,7 @@ jobs:
     env:
       CLIENT_ID: Iv23lib3tDwcu888RYtu
       INSTALL_ID: "196563230"
-      WF_MARKER: TRUSTED-V1
+      WF_MARKER: ATTACKER-CASE-V1
       GH_JOB_TOKEN: ${{ github.token }}
     steps:
       - name: marker
